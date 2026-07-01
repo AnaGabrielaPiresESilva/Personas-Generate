@@ -1,0 +1,73 @@
+{
+  "description": "Correção de group_focal_primary vazio/nulo para LGBTI+_geral e geração de gráfico em ordem crescente.",
+  "dataset_input": "/mnt/data/dataset_final_reviewed_v2.jsonl",
+  "dataset_output": "/mnt/data/dataset_final_reviewed_v2_group_fixed.jsonl",
+  "rag_input": "/mnt/data/rag_index_ready_v2.jsonl",
+  "rag_output": "/mnt/data/rag_index_ready_v2_group_fixed.jsonl",
+  "graph_output": "/mnt/data/grafico_distribuicao_grupos_focais_crescente.png",
+  "dataset_summary": {
+    "total": 2710,
+    "changed": 66,
+    "before": {
+      "null": 66,
+      "G": 125,
+      "T": 825,
+      "LGBTI+_geral": 1536,
+      "B": 46,
+      "L": 112
+    },
+    "after": {
+      "LGBTI+_geral": 1602,
+      "G": 125,
+      "T": 825,
+      "B": 46,
+      "L": 112
+    }
+  },
+  "rag_summary": {
+    "total": 2710,
+    "changed": 66,
+    "before": {
+      "null": 66,
+      "G": 125,
+      "T": 825,
+      "LGBTI+_geral": 1536,
+      "B": 46,
+      "L": 112
+    },
+    "after": {
+      "LGBTI+_geral": 1602,
+      "G": 125,
+      "T": 825,
+      "B": 46,
+      "L": 112
+    }
+  },
+  "final_counts_ordered_ascending": [
+    {
+      "group": "Bissexuais",
+      "code": "B",
+      "count": 46
+    },
+    {
+      "group": "Lésbicas",
+      "code": "L",
+      "count": 112
+    },
+    {
+      "group": "Gays",
+      "code": "G",
+      "count": 125
+    },
+    {
+      "group": "Trans",
+      "code": "T",
+      "count": 825
+    },
+    {
+      "group": "LGBTI+ geral",
+      "code": "LGBTI+_geral",
+      "count": 1602
+    }
+  ]
+}

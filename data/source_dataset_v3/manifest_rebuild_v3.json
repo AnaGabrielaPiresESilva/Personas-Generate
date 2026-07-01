@@ -1,0 +1,30 @@
+{
+  "input_file": "dataset_final_reviewed_v2_with_trans_recorte.csv",
+  "dataset_version": "v3",
+  "input_rows": 2710,
+  "dataset_rows": 2710,
+  "rag_rows": 2710,
+  "trans_recorte_counts": {
+    "nao_aplica": 1378,
+    "trans_geral": 662,
+    "transmasculina": 372,
+    "transfeminina": 264,
+    "nao_binaria": 34
+  },
+  "group_counts": {
+    "LGBTI+_geral": 1536,
+    "T": 825,
+    "G": 125,
+    "L": 112,
+    "missing": 66,
+    "B": 46
+  },
+  "output_files": {
+    "dataset_final_reviewed_jsonl": "out_dataset_v3/dataset_final_reviewed_v3.jsonl",
+    "dataset_final_reviewed_json": "out_dataset_v3/dataset_final_reviewed_v3.json",
+    "dataset_final_reviewed_csv": "out_dataset_v3/dataset_final_reviewed_v3.csv",
+    "rag_index_ready_jsonl": "out_dataset_v3/rag_index_ready_v3.jsonl",
+    "rag_index_ready_json": "out_dataset_v3/rag_index_ready_v3.json",
+    "rag_index_ready_flat_csv": "out_dataset_v3/rag_index_ready_v3_flat.csv"
+  }
+}

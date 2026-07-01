@@ -1,0 +1,3 @@
+package_id,scenario_id,scenario_title,generated_at,student_label,origin,display_order,model,prompt_version,dataset_version,rag_index_mode,cache_used,output_dir
+PACOTE-001,custom_1253db69e525,Uber,2026-06-23T00:45:29,Persona sem dataset,no_dataset_baseline,1,qwen2.5:3b,prism_classroom_v25_botao_sempre_clicavel,dataset_final_reviewed_v3_2710,text_bearing_rag_index,False,/Users/anagabrielapiresesilva/Downloads/Mestrado/Prism/prism_20/outputs/PACOTE-001
+PACOTE-001,custom_1253db69e525,Uber,2026-06-23T00:45:29,Persona com dataset,document_grounded,2,qwen2.5:3b,prism_classroom_v25_botao_sempre_clicavel,dataset_final_reviewed_v3_2710,text_bearing_rag_index,False,/Users/anagabrielapiresesilva/Downloads/Mestrado/Prism/prism_20/outputs/PACOTE-001

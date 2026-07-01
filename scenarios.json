@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cidadao_digital_trans_baixa_visao",
+    "titulo": "App Cidadão Digital",
+    "sistema": "Aplicativo governamental para atualização cadastral, solicitação de documentos, envio de anexos e agendamento de atendimento.",
+    "usuario_focal": "Homem trans adulto com baixa visão.",
+    "situacao": "Ele precisa atualizar dados pessoais, conferir o uso do nome social, anexar documentos e acompanhar o status de uma solicitação. Usa ampliação de tela e, às vezes, leitor de tela. Preocupa-se com exposição indevida do nome civil, privacidade dos documentos e linguagem respeitosa.",
+    "pontos_de_atencao": [
+      "contraste e ampliação de tela",
+      "leitor de tela",
+      "campos de formulário",
+      "nome social e nome civil",
+      "privacidade de documentos",
+      "notificações e mensagens de erro"
+    ],
+    "filters": {"group": "T"}
+  },
+  {
+    "id": "escola_conecta_lesbica_surda",
+    "titulo": "App Escola Conecta",
+    "sistema": "Aplicativo de comunicação entre escola e famílias, usado para comunicados, autorizações, reuniões e contato com professores ou coordenação.",
+    "usuario_focal": "Mulher lésbica surda, mãe de uma criança.",
+    "situacao": "Ela precisa acompanhar comunicados, autorizar eventos, marcar reuniões e conversar com a escola. Usa Libras e português escrito. Alguns comunicados são enviados por áudio, vídeo sem legenda ou ligação telefônica. Alguns formulários não representam bem famílias com duas mães.",
+    "pontos_de_atencao": [
+      "alternativa textual para áudio",
+      "legenda ou transcrição para vídeo",
+      "chat escrito",
+      "cadastro de responsáveis",
+      "família com duas mães",
+      "linguagem familiar inclusiva"
+    ],
+    "filters": {"group": "L"}
+  },
+  {
+    "id": "lacos_de_cuidado_gay_idoso_mobilidade",
+    "titulo": "App Laços de Cuidado",
+    "sistema": "Aplicativo para organizar rede de apoio, consultas, medicamentos, visitas, emergências, cuidadores, familiares, amigos e pessoas de confiança.",
+    "usuario_focal": "Homem gay idoso com mobilidade reduzida.",
+    "situacao": "Ele usa o app para organizar sua rotina de cuidado: lembretes, consultas, medicamentos, transporte, contatos de emergência e pessoas autorizadas a acompanhar informações. Deseja cadastrar seu marido, amigos próximos e pessoas de confiança como parte da rede de apoio. O sistema precisa respeitar que nem toda pessoa idosa depende de filhos ou parentes biológicos como rede principal.",
+    "pontos_de_atencao": [
+      "família escolhida e rede de apoio",
+      "cônjuge do mesmo gênero",
+      "permissões de acesso",
+      "notificações para contatos de confiança",
+      "privacidade de dados de saúde",
+      "botões grandes e fluxo simples"
+    ],
+    "filters": {"group": "G"}
+  },
+  {
+    "id": "mapa_acolhe_bissexual_neurodivergente",
+    "titulo": "App Mapa Acolhe",
+    "sistema": "Aplicativo para encontrar eventos, espaços, serviços e coletivos LGBTQIA+ com informações de acessibilidade.",
+    "usuario_focal": "Pessoa bissexual neurodivergente.",
+    "situacao": "A pessoa quer encontrar eventos LGBTQIA+ onde pessoas bissexuais sejam reconhecidas e não invisibilizadas. Também precisa saber se o ambiente terá muito barulho, luz intensa, lotação alta, local de pausa, programação clara e possibilidade de participação com menor sobrecarga sensorial. Ela quer controlar quais informações aparecem no perfil e evitar exposição desnecessária.",
+    "pontos_de_atencao": [
+      "visibilidade bissexual",
+      "categorias inclusivas",
+      "privacidade do perfil",
+      "acessibilidade sensorial",
+      "nível de ruído, iluminação e lotação",
+      "agenda clara e notificações controláveis"
+    ],
+    "filters": {"group": "B"}
+  },
+  {
+    "id": "vagas_inclusiva_nao_binaria_daltonismo",
+    "titulo": "Plataforma Vagas+ Inclusiva",
+    "sistema": "Plataforma de emprego para criar perfil, cadastrar currículo, buscar vagas, candidatar-se e acompanhar processos seletivos.",
+    "usuario_focal": "Pessoa LGBTQIA+ não-binária com daltonismo.",
+    "situacao": "A pessoa precisa informar nome social, pronomes e dados profissionais, candidatar-se a vagas e acompanhar o status dos processos. A plataforma usa cores para indicar etapas e pode expor dados legais ou pessoais sem controle suficiente.",
+    "pontos_de_atencao": [
+      "status não apenas por cor",
+      "contraste e rótulos textuais",
+      "nome social e nome civil",
+      "pronomes",
+      "campos de gênero",
+      "privacidade do perfil e visibilidade para recrutadores"
+    ],
+    "filters": {"group": "LGBTI+_geral"}
+  }
+]
